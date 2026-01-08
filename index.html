@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>On Boarding Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="step-progress">
+    <div class="step active">1</div>
+    <div class="step">2</div>
+    <div class="step">3</div>
+    <div class="step">4</div>
+</div>
+
+<div class="form form1">
+    <h2 class="heading">LOGIN FORM</h2>
+
+    <div>
+        <label>FIRST NAME</label>
+        <input id="fname" type="text" placeholder="First Name" required>
+    </div>
+
+    <div>
+        <label>LAST NAME</label>
+        <input id="lname" type="text" placeholder="Last Name" required>
+    </div>
+
+    <div>
+        <label>EMAIL</label>
+        <input id="email" type="email" placeholder="Email" required>
+    </div>
+
+    <div>
+        <label>CONTACT</label>
+        <input id="contact" type="number" placeholder="Phone" required>
+    </div>
+
+    <div>
+        <label>PASSWORD</label>
+        <input id="password" type="password" placeholder="Password">
+    </div>
+
+    <div class="button">
+        <button class="next">Next</button>
+    </div>
+</div>
+
+<div class="form form2">
+    <h2>EDUCATION DETAILS</h2>
+
+    <div>
+        <label>EDUCATION</label>
+        <div class="radio-group">
+            <label><input type="radio" name="educ" value="school"> School</label>
+            <label><input type="radio" name="educ" value="inter"> Inter</label>
+            <label><input type="radio" name="educ" value="btech"> B.Tech</label>
+        </div>
+    </div>
+
+    <div>
+        <label>COURSE</label>
+        <input id="Course" type="text" placeholder="Course / Stream">
+    </div>
+
+    <div>
+        <label>COLLEGE</label>
+        <input id="College" type="text" placeholder="College Name">
+    </div>
+
+    <div>
+        <label>UNIVERSITY</label>
+        <input id="University" type="text" placeholder="University / Board">
+    </div>
+
+    <div class="button">
+        <button class="prev">Previous</button>
+        <button class="next">Next</button>
+    </div>
+</div>
+
+<div class="form form3">
+    <h2>EXPERIENCE</h2>
+
+    <div>
+        <label>YEARS</label>
+        <input id="experience" type="number" min="0" placeholder="Years of Experience">
+    </div>
+
+    <div>
+        <label>COMPANY</label>
+        <input id="company" type="text" placeholder="Last Company">
+    </div>
+
+    <div class="button">
+        <button class="prev">Previous</button>
+        <button class="next">Next</button>
+    </div>
+</div>
+
+<div class="form form4">
+    <h2>VERIFICATION</h2>
+
+    <div>
+        <label>ALL MY DETAILS ARE CORRECT</label>
+        <input id="verify" type="checkbox">
+    </div>
+
+    <div class="button">
+        <button class="prev">Previous</button>
+        <button class="submit">Submit</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
